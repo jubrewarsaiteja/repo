@@ -1,0 +1,123 @@
+"""str1 = "This is a string.\n We are creating in the python."
+print(str1)"""
+
+"""str = "Hello"
+print(str[0])
+str[0] = "a" # string are immutable"""
+
+"""str1 = "HEllo "
+str2 = "World"
+str3 = str1 + " " + str2
+print(str3)
+print(len(str3))
+print(len(str1))
+print(len(str2))"""
+
+"""# string indexing
+str = "HEllo World"
+ch = str[0]
+print(ch)
+# string slicing
+str = "Hello World"
+print(str[1:])
+print(str[6:len(str)])
+print(str[ :5])
+print(str[6:])
+# string negative slicing
+str = "APPLE"
+print(str[-3:-1])
+print(str[-5:])
+print(str[ :-2])"""
+"""# string functions
+str = " i am studying python programming Language."
+print(str.endswith("age."))# True
+str = "i am studying  from python from Apnacollege."
+str = str.capitalize()# capitalse the first letter
+print(str)
+print(str.replace("o","a"))# replaces all o with a
+print(str.replace("python","java"))#replaces python with java
+print(str.find("from"))# returns the starting index of from
+print(str.find("Q"))#returns -1 if not found
+print(str.count("from"))# counts the number of times from occurs
+
+# Write a program to input user's first name and print its length.
+name = input("Enter your first  name: ")
+print("Length of your first name is: ", len(name))
+ #write a program to find occurence of a $ in a string.
+str = "Hi $ welcome to $ python programming $"
+print( str.count("$"))"""
+
+# conditional statements
+"""light = "green"
+if(light == "green"):
+    print("Go")
+elif(light == "yellow"):
+    print("Get  Ready")
+else:
+    print("stop")
+print("end of program")"""
+
+"""num = 5
+if(num > 2):
+    print("Greater than 2")
+if(num > 3):# prints both conditions are true
+    print("Greater than 3")
+
+num = 5
+if(num > 2):
+    print("Greater than 2")
+elif(num > 3):# prints only first condition is true
+    print("Greater than 3")"""
+
+"""age = 14
+if(age >= 18):
+    print("You can vote")#indented block
+else:print("you cannot vote")"""
+
+"""marks = int(input("Enter your marks : ")) 
+if(marks >= 90):
+    print("Grade A")
+elif(marks >= 80 and marks < 90):
+    print("Grade B")
+elif(marks >= 70 and marks < 80):
+    print("Grade C")
+else:
+    print("Grade D")"""
+
+# nested conditional statements
+"""age = 22
+if(age >= 18):
+    print("You can vote")
+    if(age >= 25):
+        print("You can contest in elections")
+
+    else:
+        print("You cannnot contest in elections")
+else:
+    print("You cannot vote") """
+
+# let's practice questions
+# write a program to check if a number entered by user is even or odd.
+"""num = int(input("Enter a number: "))
+if(num % 2 == 0):
+    print("Even number")
+else:
+    print("odd number") """
+
+# write a program to find the greatest of three numbers entered by user.
+"""a =int(input("Enter first number : "))
+b =int(input("Enter second number : "))
+c =int(input("Enter third number : "))
+if(a > b and a > c):
+    print("a is greatest")
+elif( b > c):
+    print("b is greatest")
+else:
+    print("c is greatest")"""
+
+# write a program to check if a number is a multiple of 7 or not.
+"""num = int(input("Enter a number : "))
+if(num % 5 == 0):
+   print("Multiple of 5")
+else:
+   print("Not a multiple of 5")"""      
